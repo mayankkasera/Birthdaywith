@@ -1,0 +1,2635 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>For Priyanshi ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    box-sizing:border-box
+}
+
+html,body{
+    margin:0;
+    width:100%;
+    height:100%;
+    overflow:hidden
+}
+
+body{
+    font-family:Poppins,sans-serif;
+    background:#08030b;
+    color:#fff
+}
+
+/* =====================================================
+   FLOATING BACKGROUND - BUGS + WORMS + HEARTS
+   ===================================================== */
+
+.funny-bugs{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:-1;
+    overflow:hidden;
+    opacity:.30;
+}
+
+.funny-bugs span{
+    position:absolute;
+    font-size:28px;
+    animation:floatBug 12s ease-in-out infinite;
+    user-select:none;
+}
+
+/* Positions */
+
+.funny-bugs span:nth-child(1){
+    left:7%;
+    top:14%;
+    animation-delay:-2s
+}
+
+.funny-bugs span:nth-child(2){
+    left:82%;
+    top:21%;
+    animation-delay:-7s
+}
+
+.funny-bugs span:nth-child(3){
+    left:16%;
+    top:78%;
+    animation-delay:-4s
+}
+
+.funny-bugs span:nth-child(4){
+    left:89%;
+    top:74%;
+    animation-delay:-10s
+}
+
+.funny-bugs span:nth-child(5){
+    left:32%;
+    top:10%;
+    animation-delay:-6s
+}
+
+.funny-bugs span:nth-child(6){
+    left:66%;
+    top:12%;
+    animation-delay:-11s
+}
+
+.funny-bugs span:nth-child(7){
+    left:5%;
+    top:49%;
+    animation-delay:-8s
+}
+
+.funny-bugs span:nth-child(8){
+    left:94%;
+    top:46%;
+    animation-delay:-3s
+}
+
+.funny-bugs span:nth-child(9){
+    left:28%;
+    top:91%;
+    animation-delay:-9s
+}
+
+.funny-bugs span:nth-child(10){
+    left:71%;
+    top:87%;
+    animation-delay:-1s
+}
+
+.funny-bugs span:nth-child(11){
+    left:45%;
+    top:72%;
+    animation-delay:-5s
+}
+
+.funny-bugs span:nth-child(12){
+    left:55%;
+    top:32%;
+    animation-delay:-12s
+}
+
+.funny-bugs span:nth-child(13){
+    left:20%;
+    top:38%;
+    animation-delay:-4s
+}
+
+.funny-bugs span:nth-child(14){
+    left:76%;
+    top:58%;
+    animation-delay:-9s
+}
+
+.funny-bugs span:nth-child(15){
+    left:42%;
+    top:20%;
+    animation-delay:-6s
+}
+
+.funny-bugs span:nth-child(16){
+    left:12%;
+    top:65%;
+    animation-delay:-2s
+}
+
+.funny-bugs span:nth-child(17){
+    left:60%;
+    top:82%;
+    animation-delay:-10s
+}
+
+.funny-bugs span:nth-child(18){
+    left:88%;
+    top:12%;
+    animation-delay:-5s
+}
+
+/* Pink hearts */
+
+.funny-bugs span:nth-child(3),
+.funny-bugs span:nth-child(9),
+.funny-bugs span:nth-child(15){
+    font-size:25px;
+    filter:drop-shadow(0 0 10px #ff4f9a);
+}
+
+/* Light pink hearts */
+
+.funny-bugs span:nth-child(5),
+.funny-bugs span:nth-child(11),
+.funny-bugs span:nth-child(17){
+    font-size:22px;
+    filter:drop-shadow(0 0 10px #ff9dcc);
+}
+
+/* Purple hearts */
+
+.funny-bugs span:nth-child(7),
+.funny-bugs span:nth-child(13){
+    font-size:27px;
+    filter:drop-shadow(0 0 12px #b56cff);
+}
+
+/* Bugs */
+
+.funny-bugs span:nth-child(1),
+.funny-bugs span:nth-child(4),
+.funny-bugs span:nth-child(8),
+.funny-bugs span:nth-child(12),
+.funny-bugs span:nth-child(16){
+    font-size:30px;
+}
+
+/* Floating animation */
+
+@keyframes floatBug{
+
+    0%{
+        transform:translate(0,0) rotate(-8deg);
+    }
+
+    25%{
+        transform:translate(12px,-15px) rotate(5deg);
+    }
+
+    50%{
+        transform:translate(25px,-30px) rotate(8deg);
+    }
+
+    75%{
+        transform:translate(10px,-18px) rotate(-5deg);
+    }
+
+    100%{
+        transform:translate(0,0) rotate(-8deg);
+    }
+}
+
+
+/* =====================================================
+   BACKGROUND
+   ===================================================== */
+
+.bg{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+
+    background:
+        radial-gradient(
+            circle at 50% 25%,
+            #76163f55,
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            #ff3d9140,
+            transparent 28%
+        ),
+        #08030b;
+}
+
+
+/* =====================================================
+   CANVAS EFFECT
+   ===================================================== */
+
+#fx{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:50;
+}
+
+
+/* =====================================================
+   SCENES
+   ===================================================== */
+
+.scene{
+    position:absolute;
+    inset:0;
+
+    display:none;
+    align-items:center;
+    justify-content:center;
+
+    padding:22px;
+
+    opacity:0;
+    transform:translateX(45px) scale(.98);
+
+    transition:.55s ease;
+
+    z-index:2;
+}
+
+.scene.active{
+    display:flex;
+    opacity:1;
+    transform:none;
+}
+
+
+/* =====================================================
+   CARD
+   ===================================================== */
+
+.card{
+    width:min(950px,95%);
+    max-height:91vh;
+
+    overflow:auto;
+
+    padding:48px 28px;
+
+    text-align:center;
+
+    border:1px solid #fff2;
+    border-radius:35px;
+
+    background:#ffffff0b;
+
+    backdrop-filter:blur(16px);
+
+    box-shadow:
+        0 25px 100px #ff2d7c20;
+}
+
+.card::-webkit-scrollbar{
+    display:none
+}
+
+
+/* =====================================================
+   TEXT
+   ===================================================== */
+
+.serif{
+    font-family:"Cormorant Garamond",serif
+}
+
+.pink{
+    color:#ff83bc
+}
+
+.tiny{
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:#ffb4d5;
+    font-size:11px
+}
+
+h1{
+    font:
+        600
+        clamp(65px,14vw,140px)/.78
+        "Cormorant Garamond";
+
+    margin:25px 0;
+
+    color:#ff83bc;
+
+    text-shadow:
+        0 0 45px #ff3f9566
+}
+
+h2{
+    font:
+        600
+        clamp(42px,7vw,72px)/1
+        "Cormorant Garamond";
+
+    margin:10px 0
+}
+
+p{
+    line-height:1.8;
+    color:#f1d5e1
+}
+
+
+/* =====================================================
+   BUTTON
+   ===================================================== */
+
+.btn{
+    border:0;
+
+    padding:15px 29px;
+
+    border-radius:99px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3e91,
+            #ff7777
+        );
+
+    color:#fff;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 10px 35px #ff3e9144;
+
+    transition:.2s
+}
+
+.btn:hover{
+    transform:
+        translateY(-3px)
+        scale(1.03)
+}
+
+
+/* =====================================================
+   COUNTER
+   ===================================================== */
+
+.counter{
+    position:fixed;
+    z-index:40;
+
+    top:18px;
+    left:18px;
+
+    font-size:12px;
+
+    color:#e9afc8;
+
+    background:#120711bb;
+
+    padding:8px 13px;
+
+    border-radius:99px;
+
+    border:1px solid #fff2
+}
+
+
+/* =====================================================
+   MUSIC
+   ===================================================== */
+
+.music{
+    position:fixed;
+
+    right:18px;
+    top:18px;
+
+    z-index:40;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    border:1px solid #fff3;
+
+    background:#ff3e91;
+
+    color:#fff;
+
+    cursor:pointer
+}
+
+
+/* =====================================================
+   DOTS
+   ===================================================== */
+
+.dots{
+    position:fixed;
+
+    right:20px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    z-index:40;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:9px
+}
+
+.dot{
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    border:0;
+
+    background:#ffffff55;
+
+    padding:0;
+
+    cursor:pointer
+}
+
+.dot.on{
+    background:#ff70ae;
+
+    box-shadow:
+        0 0 12px #ff70ae
+}
+
+
+/* =====================================================
+   GENERAL
+   ===================================================== */
+
+.next{
+    margin-top:27px
+}
+
+.hint{
+    font-size:11px;
+    opacity:.45;
+    margin-top:18px
+}
+
+
+/* =====================================================
+   GALLERY
+   ===================================================== */
+
+.gallery{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:15px
+}
+
+.two-gallery{
+    grid-template-columns:
+        repeat(2,1fr);
+
+    max-width:700px;
+
+    margin:20px auto
+}
+
+.photo{
+    height:300px;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    background:#1b0914;
+
+    border:1px solid #fff2;
+
+    position:relative;
+
+    cursor:pointer
+}
+
+.photo img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s
+}
+
+.photo:hover img{
+    transform:scale(1.07);
+    transition:transform .5s ease;
+    will-change:transform;
+}
+
+.tag{
+    position:absolute;
+
+    left:11px;
+    bottom:11px;
+
+    padding:7px 11px;
+
+    border-radius:99px;
+
+    background:#0009;
+
+    font-size:11px
+}
+
+
+/* =====================================================
+   SINGLE PHOTO
+   ===================================================== */
+
+.single-photo{
+    width:min(430px,90%);
+
+    margin:
+        20px auto 15px;
+
+    position:relative
+}
+
+.single-photo img{
+    width:100%;
+    height:540px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+
+    display:block;
+
+    box-shadow:
+        0 25px 70px #0008;
+
+    cursor:pointer
+}
+
+
+
+
+
+
+
+/* SINGLE PHOTO HOVER FIX
+   Keep the original 430px x 540px layout box and zoom only inside it.
+   This prevents the image from covering the text below/above it. */
+.single-photo{
+    overflow:hidden;
+    border-radius:30px;
+}
+
+.single-photo img{
+    transform:scale(1);
+    transform-origin:center center;
+    will-change:transform;
+    transition:transform .55s cubic-bezier(.22,1,.36,1);
+}
+
+.single-photo:hover img{
+    transform:scale(1.035);
+}
+
+/* =====================================================
+   QUOTE
+   ===================================================== */
+
+.quote{
+    font:
+        600
+        31px/1.25
+        "Cormorant Garamond";
+
+    color:#ffd3e5;
+
+    max-width:650px;
+
+    margin:25px auto
+}
+
+.quote:before{
+    content:"“";
+
+    font-size:65px;
+
+    color:#ff76b3;
+
+    vertical-align:-20px;
+
+    margin-right:5px
+}
+
+
+/* =====================================================
+   LITTLE PILLS
+   ===================================================== */
+
+.little{
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+    margin:20px 0
+}
+
+.pill{
+    padding:9px 14px;
+
+    border-radius:99px;
+
+    background:#ffffff0a;
+
+    border:1px solid #fff2;
+
+    font-size:12px;
+
+    color:#f4c8d9
+}
+
+
+/* =====================================================
+   TIMELINE
+   ===================================================== */
+
+.timeline{
+    max-width:780px;
+    margin:auto
+}
+
+.event{
+    padding:17px;
+
+    border:1px solid #fff2;
+
+    border-radius:22px;
+
+    background:#ffffff09;
+
+    margin:13px 0;
+
+    text-align:left
+}
+
+.date{
+    color:#ff8fbe;
+    font-weight:600
+}
+
+.event h3{
+    font:
+        600
+        30px
+        "Cormorant Garamond";
+
+    margin:3px 0
+}
+
+.event p{
+    font-size:14px;
+    margin:0
+}
+
+
+/* =====================================================
+   QUESTION BOX
+   ===================================================== */
+
+.qbox{
+    max-width:760px;
+
+    margin:auto;
+
+    padding:45px 25px;
+
+    border-radius:30px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #351126,
+            #170711
+        );
+
+    border:1px solid #ff80b533;
+
+    box-shadow:
+        0 20px 80px #ff2d7c18
+}
+
+.q{
+    font:
+        600
+        clamp(35px,6vw,62px)
+        "Cormorant Garamond";
+
+    margin:
+        15px 0 30px
+}
+
+.answers{
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    min-height:65px
+}
+
+.no.running{
+    position:fixed;
+
+    z-index:60;
+
+    transition:.08s
+}
+
+#yesMsg{
+    display:none;
+
+    margin-top:28px;
+
+    font:
+        600
+        35px
+        "Cormorant Garamond";
+
+    color:#ff9bc7
+}
+
+
+/* =====================================================
+   LETTER
+   ===================================================== */
+
+.letter{
+    max-width:760px;
+
+    margin:auto;
+
+    background:#fff8fb;
+
+    color:#391426;
+
+    padding:40px 35px;
+
+    border-radius:10px;
+
+    transform:rotate(-1deg);
+
+    box-shadow:
+        0 25px 70px #0008
+}
+
+.letter h2{
+    color:#6c1d46
+}
+
+.letter p{
+    font:
+        22px/1.5
+        "Cormorant Garamond";
+
+    color:#4a2637
+}
+
+
+/* =====================================================
+   FINAL
+   ===================================================== */
+
+.final h2{
+    font-size:
+        clamp(60px,11vw,120px);
+
+    color:#ff83bc
+}
+
+.big{
+    font-size:26px
+}
+
+
+/* =====================================================
+   IMAGE MODAL
+   ===================================================== */
+
+.modal{
+    display:none;
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:100;
+
+    background:#000d;
+
+    place-items:center
+}
+
+.modal.show{
+    display:grid
+}
+
+.modal img{
+    max-width:92vw;
+    max-height:88vh;
+
+    border-radius:20px
+}
+
+.close{
+    position:absolute;
+
+    right:25px;
+    top:10px;
+
+    font-size:40px;
+
+    cursor:pointer
+}
+
+
+/* =====================================================
+   SOLO GRID
+   ===================================================== */
+
+.solo-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(2,1fr);
+
+    gap:18px;
+
+    max-width:820px;
+
+    margin:20px auto
+}
+
+.solo-card{
+    position:relative;
+
+    height:330px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    border:1px solid #fff2;
+
+    background:#1b0914;
+
+    cursor:pointer
+}
+
+.solo-card:first-child{
+    grid-column:span 2;
+
+    height:420px
+}
+
+.solo-card img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s
+}
+
+.solo-card:hover img{
+    transform:scale(1.08);
+    transition:transform .6s ease;
+    will-change:transform;
+}
+
+.solo-caption{
+    position:absolute;
+
+    left:15px;
+    right:15px;
+    bottom:15px;
+
+    padding:13px 15px;
+
+    border-radius:18px;
+
+    background:#100812bb;
+
+    backdrop-filter:blur(10px);
+
+    font:
+        600
+        21px/1.15
+        "Cormorant Garamond";
+
+    color:#ffe0ec
+}
+
+.three-photo-grid{
+    grid-template-columns:
+        repeat(2,1fr)
+}
+
+.three-photo-grid .solo-card:first-child{
+    grid-column:span 2;
+    height:420px
+}
+
+.three-photo-grid .solo-card:not(:first-child){
+    height:260px
+}
+
+
+/* =====================================================
+   LOVE CARD
+   ===================================================== */
+
+.love-card{
+    max-width:720px;
+
+    margin:20px auto;
+
+    padding:25px;
+
+    border-radius:26px;
+
+    background:#ffffff0a;
+
+    border:1px solid #fff2
+}
+
+.reasons{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:12px
+}
+
+.reason{
+    padding:18px 10px;
+
+    border-radius:20px;
+
+    background:#ff4f9812;
+
+    border:1px solid #ffb2d533;
+
+    font-size:13px
+}
+
+.surprise-text{
+    font:
+        600
+        38px/1.2
+        "Cormorant Garamond";
+
+    color:#ffd3e5
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media(max-width:700px){
+
+    .solo-card{
+        height:250px
+    }
+
+    .solo-card:first-child{
+        height:330px
+    }
+
+    .solo-caption{
+        font-size:18px
+    }
+
+    .reasons{
+        grid-template-columns:1fr
+    }
+
+    .solo-grid{
+        gap:12px
+    }
+
+    .gallery{
+        grid-template-columns:
+            1fr 1fr
+    }
+
+    .photo{
+        height:220px
+    }
+
+    .single-photo img{
+        height:430px
+    }
+
+    .dots{
+        right:10px
+    }
+
+    .card{
+        padding:38px 18px
+    }
+}
+
+@media(max-width:430px){
+
+    .gallery{
+        grid-template-columns:1fr
+    }
+}
+
+
+@media (hover:none), (pointer:coarse){
+    .photo:hover img,
+    .solo-card:hover img,
+    .single-photo:hover img{
+        transform:none;
+    }
+}
+
+
+/* MOBILE FIX FOR PHOTO SLIDES 11 & 12
+   Give each photo its own row on narrow screens so captions/text never
+   overlap or sit on top of the next image. */
+@media(max-width:700px){
+    .solo-grid,
+    .three-photo-grid{
+        grid-template-columns:1fr;
+        max-width:100%;
+        gap:14px;
+    }
+
+    .solo-grid .solo-card,
+    .three-photo-grid .solo-card,
+    .solo-grid .solo-card:first-child,
+    .three-photo-grid .solo-card:first-child{
+        grid-column:span 1;
+        height:300px;
+    }
+
+    .solo-grid .solo-card:first-child,
+    .three-photo-grid .solo-card:first-child{
+        height:340px;
+    }
+
+    .solo-caption{
+        left:10px;
+        right:10px;
+        bottom:10px;
+        padding:10px 12px;
+        font-size:17px;
+    }
+
+    .solo-card img{
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+
+    .love-card{
+        margin-top:18px;
+    }
+}
+
+@media(max-width:430px){
+    .solo-grid,
+    .three-photo-grid{
+        gap:12px;
+    }
+
+    .solo-grid .solo-card,
+    .three-photo-grid .solo-card{
+        height:280px;
+    }
+
+    .solo-grid .solo-card:first-child,
+    .three-photo-grid .solo-card:first-child{
+        height:315px;
+    }
+
+    .solo-caption{
+        font-size:16px;
+        line-height:1.2;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<!-- =====================================================
+     FLOATING BUGS + WORMS + HEARTS
+     ===================================================== -->
+
+<div class="funny-bugs" aria-hidden="true">
+
+    <span>🐛</span>
+    <span>🪱</span>
+    <span>❤️</span>
+
+    <span>🐛</span>
+    <span>💗</span>
+    <span>🪱</span>
+
+    <span>💜</span>
+    <span>🐛</span>
+    <span>❤️</span>
+
+    <span>🪱</span>
+    <span>💗</span>
+    <span>🐛</span>
+
+    <span>💜</span>
+    <span>🪱</span>
+    <span>❤️</span>
+
+    <span>🐛</span>
+    <span>💗</span>
+    <span>🪱</span>
+
+</div>
+
+
+<div class="bg"></div>
+
+<canvas id="fx"></canvas>
+
+<div class="counter" id="counter">
+    1 / 15
+</div>
+
+<div class="dots" id="dots"></div>
+
+
+<!-- MUSIC -->
+
+<button class="music" onclick="toggleMusic()">
+    ♫
+</button>
+
+<audio id="music" autoplay>
+    <source src="music/romantic.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="music2">
+    <source src="music/romantic2.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- =====================================================
+     SCENE 1
+     ===================================================== -->
+
+<section class="scene active">
+
+<div class="card">
+
+    <div class="tiny">
+        25 • 08 • 2026
+    </div>
+
+    <div style="font-size:60px">
+        ❤️
+    </div>
+
+    <h1>
+        Priyanshi
+    </h1>
+
+    <h2>
+        Ek chhoti si journey...
+    </h2>
+
+    <p>
+        Ek ladka tha... ek ladki thi...
+        <br>
+        aur phir dono ne milkar
+        <b>lifetime ki cutest story</b>
+        bana di. 🥹
+    </p>
+
+    <button
+        class="btn next"
+        onclick="startFirstSong();next()">
+
+        Start Our Journey ✨
+
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 2
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Before We Begin ❤️
+    </div>
+
+    <h2>
+        Ek chhoti si baat...
+    </h2>
+
+    <div style="font-size:70px;margin:25px">
+        🥹❤️✨
+    </div>
+
+    <p class="quote">
+        Kuch stories plan nahi hoti...
+        bas ek din shuru ho jaati hain.
+    </p>
+
+    <p>
+        Hamari bhi kuch aisi hi thi.
+        Ek meeting se shuru hui...
+        aur aaj
+        <b>lifetime wali story</b>
+        ban gayi. ❤️
+    </p>
+
+    <button class="btn next" onclick="next()">
+        Aage Chalo →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 3
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Just One More Thing 🌷
+    </div>
+
+    <h2>
+        Ready ho, Shimdi? 😌❤️
+    </h2>
+
+    <div style="font-size:70px;margin:20px">
+        🐛🪱😂❤️
+    </div>
+
+    <p class="big">
+        Aaj ki journey mein kuch memories hain,
+        <br>
+        thodi si masti hai...
+        aur bahut saara pyaar. ❤️
+    </p>
+
+    <p>
+        Baaki duniya ke liye ye random names hain...
+        <br>
+        <b>
+            hamare liye ye full-time pyaar ki language hai. 😂❤️
+        </b>
+    </p>
+
+    <button class="btn next" onclick="next()">
+        Twist Dekho 😏 →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 4
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="qbox">
+
+        <div style="font-size:65px">
+            🎵😏
+        </div>
+
+        <div class="tiny">
+            Ek Important Sawal 😂
+        </div>
+
+        <div class="q">
+
+            Kya hua, Shimdi? 😏
+
+            <br>
+
+            <span class="pink">
+                Song achha nahi lag raha?
+            </span>
+
+        </div>
+
+        <p>
+            Chalo koi nahi...
+            <b>
+                madam ka taste respect karte hain
+            </b>
+            😂❤️
+
+            <br>
+
+            Ek aur song try karte hain.
+        </p>
+
+        <button
+            class="btn"
+            onclick="changeSong()">
+
+            Song Change Karo 🎵
+
+        </button>
+
+    </div>
+
+    <button class="btn next" onclick="next()">
+        Ab chalo... →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 5
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Chapter 01
+    </div>
+
+    <h2>
+        20 April 2024 🌸
+    </h2>
+
+    <h1 style="font-size:85px">
+        We Met
+    </h1>
+
+    <p>
+        Us din hum pehli baar mile the.
+    </p>
+
+    <div class="gallery two-gallery">
+
+        <div class="photo">
+
+            <img
+                src="photos/13.png"
+                onclick="zoom(this)">
+
+            <span class="tag">
+                Tumhari Photo ❤️
+            </span>
+
+        </div>
+
+        <div class="photo">
+
+            <img
+                src="photos/14.jpeg"
+                onclick="zoom(this)">
+
+            <span class="tag">
+                Hamari Photo 🌸
+            </span>
+
+        </div>
+
+    </div>
+
+    <p>
+        Tab kya pata tha ki saamne wali ladki
+        ek din meri
+        <b>“Priyanshi”</b>
+        nahi...
+        meri
+        <b>“wife”</b>
+        ban jayegi. 😌❤️
+    </p>
+
+    <button class="btn next" onclick="next()">
+        Aur suno... →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 6
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Chapter 02
+    </div>
+
+    <h2>
+        07 July 2024 💍
+    </h2>
+
+    <h1 style="font-size:85px">
+        Engaged
+    </h1>
+
+    <div class="single-photo">
+
+        <img
+            src="photos/15.jpg"
+            onclick="zoom(this)"
+            alt="Engagement">
+
+    </div>
+
+    <p>
+        Relationship ka official software update:
+    </p>
+
+    <p>
+        <b>
+            Engaged v1.0 — Lifetime Support Included 😂
+        </b>
+    </p>
+
+    <button class="btn next" onclick="next()">
+        Next Memory →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 7
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Chapter 03
+    </div>
+
+    <h2>
+        02 March 2025 ❤️
+    </h2>
+
+    <h1 style="font-size:85px">
+        Shaadi
+    </h1>
+
+    <div class="single-photo">
+
+        <img
+            src="photos/16.jpg"
+            onclick="zoom(this)"
+            alt="Wedding">
+
+    </div>
+
+    <p>
+        Phir officially tum meri aur main tumhara. 🥹
+    </p>
+
+    <p>
+        Saath mein mila lifetime package —
+        <b>
+            pyaar + care + arguments + manaana
+            + unlimited “kuch nahi hua”
+        </b>
+        😂
+    </p>
+
+    <button class="btn next" onclick="next()">
+        Shaadi ke baad ki story 😏
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 8
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Real Life Update 😤❤️
+    </div>
+
+    <h2>
+        Ladai Bhi Zaroori Hai 😂
+    </h2>
+
+    <p>
+        Tum:
+        <b>
+            “Mujhse baat mat karo.”
+        </b>
+        😤
+    </p>
+
+    <p>
+        Main:
+        <b>
+            “Accha baba sorry.”
+        </b>
+        🥲
+    </p>
+
+    <p>
+        5 minute baad:
+        <b>
+            “Khana khaogi?”
+        </b>
+        😂
+    </p>
+
+    <div class="little">
+
+        <span class="pill">
+            100% Love ❤️
+        </span>
+
+        <span class="pill">
+            20% Ladai 😤
+        </span>
+
+        <span class="pill">
+            1000% Manaana 😂
+        </span>
+
+    </div>
+
+    <p>
+        Hum perfect nahi hain...
+        <br>
+        bas
+        <b>
+            ek-doosre ke liye perfect pagal
+        </b>
+        hain. ❤️
+    </p>
+
+    <button class="btn next" onclick="next()">
+        Ab tumhari baari... 👀
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 9
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="qbox">
+
+        <div class="tiny">
+            Most Important Question ⚠️
+        </div>
+
+        <div class="q">
+
+            Shaadi ko 1.5 year ho gaye...
+
+            <br>
+
+            <span class="pink">
+                Do you still love me? ❤️
+            </span>
+
+        </div>
+
+        <div class="answers">
+
+            <button
+                class="btn"
+                onclick="yes()">
+
+                YES ❤️
+
+            </button>
+
+            <button
+                class="btn"
+                id="no"
+                onclick="runNo()"
+                onmouseenter="runNo()"
+                ontouchstart="runNo(); event.preventDefault()"
+                onpointerenter="runNo()">
+
+                NO 😏
+
+            </button>
+
+        </div>
+
+        <div id="yesMsg">
+
+            Mujhe pata tha! 😌❤️
+
+            <br>
+
+            <small style="font:15px Poppins">
+                NO ka option sirf decoration tha. 😂
+            </small>
+
+        </div>
+
+    </div>
+
+    <button
+        class="btn next"
+        id="afterYes"
+        style="display:none"
+        onclick="next()">
+
+        Good Girl 😌 — Aage Chalo →
+
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 10
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        A little pause... just for her 🌷
+    </div>
+
+    <h2>
+        My Favourite Girl ❤️
+    </h2>
+
+    <div class="single-photo">
+
+        <img
+            src="photos/07.jpg"
+            onclick="zoom(this)"
+            alt="Priyanshi">
+
+    </div>
+
+    <div class="quote">
+
+        Tum ho toh normal sa din bhi special lagta hai...
+        aur main thoda zyada lucky. ❤️
+
+    </div>
+
+    <p>
+        Bas ek photo nahi...
+        <b>
+            meri favourite person ka favourite frame.
+        </b>
+        🥹
+    </p>
+
+    <button class="btn next" onclick="next()">
+        But wait... 👀
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 11
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Warning: Too Much Cuteness Ahead 😍
+    </div>
+
+    <h2>
+        Seriously... Itni Cute Kaise? ❤️
+    </h2>
+
+    <div class="solo-grid">
+
+        <div
+            class="solo-card"
+            onclick="zoom(this.querySelector('img'))">
+
+            <img src="photos/077.jpg">
+
+            <div class="solo-caption">
+
+                Meri favourite smile...
+                aur haan, iske saamne mera attitude
+                automatically khatam. 😌❤️
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="solo-card"
+            onclick="zoom(this.querySelector('img'))">
+
+            <img src="photos/08.jpeg">
+
+            <div class="solo-caption">
+
+                Tum ready ho ya na ho...
+                meri nazar mein toh hamesha pretty hi lagti ho. 🌸
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="solo-card"
+            onclick="zoom(this.querySelector('img'))">
+
+            <img src="photos/09.jpeg">
+
+            <div class="solo-caption">
+
+                Ek photo, aur mood instantly better.
+                Itna unfair talent kyun hai tumhare paas? 😂
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <button class="btn next" onclick="next()">
+        Abhi aur hai 😏 →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 12
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Two More Reasons To Smile ✨
+    </div>
+
+    <h2>
+        Priyanshi Being Priyanshi 🥹
+    </h2>
+
+    <div class="solo-grid three-photo-grid">
+
+        <div
+            class="solo-card"
+            onclick="zoom(this.querySelector('img'))">
+
+            <img src="photos/10.jpg">
+
+            <div class="solo-caption">
+
+                Cute bhi, meri favourite bhi...
+                aur kabhi-kabhi thodi dangerous bhi. 😂❤️
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="solo-card"
+            onclick="zoom(this.querySelector('img'))">
+
+            <img src="photos/11.jpeg">
+
+            <div class="solo-caption">
+
+                Agar sundarta ka koi birthday hota,
+                toh shayad aaj hi hota. 🎂🌷
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="solo-card"
+            onclick="zoom(this.querySelector('img'))">
+
+            <img src="photos/12.jpeg">
+
+            <div class="solo-caption">
+
+                Ek aur favourite moment...
+                kyunki do photos mein tumhari cuteness
+                fit hi nahi hoti. 🥹❤️
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="love-card">
+
+        <div class="surprise-text">
+            Why I Still Choose You ❤️
+        </div>
+
+        <div class="reasons">
+
+            <div class="reason">
+                🥹 Tumhare saath boring moments bhi
+                memories ban jaate hain.
+            </div>
+
+            <div class="reason">
+                😂 Tumse ladai karke bhi
+                tumse hi baat karni hoti hai.
+            </div>
+
+            <div class="reason">
+                ❤️ Kyunki tum sirf meri wife nahi...
+                meri favourite person ho.
+            </div>
+
+        </div>
+
+    </div>
+
+    <button class="btn next" onclick="next()">
+        Okay... ab hum dono 😍 →
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 13
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        Us, in little moments 📸
+    </div>
+
+    <h2>
+        Hum Dono
+    </h2>
+
+    <p>
+        Har photo mein alag mood...
+        par favourite person same. ❤️
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="photos/01.jpg" onclick="zoom(this)">
+            <span class="tag">Us ❤️</span>
+        </div>
+
+        <div class="photo">
+            <img src="photos/02.jpg" onclick="zoom(this)">
+            <span class="tag">Together 🥰</span>
+        </div>
+
+        <div class="photo">
+            <img src="photos/03.jpg" onclick="zoom(this)">
+            <span class="tag">That smile 🌸</span>
+        </div>
+
+        <div class="photo">
+            <img src="photos/04.jpeg" onclick="zoom(this)">
+            <span class="tag">Memory ✨</span>
+        </div>
+
+        <div class="photo">
+            <img src="photos/05.jpeg" onclick="zoom(this)">
+            <span class="tag">My person 🤍</span>
+        </div>
+
+        <div class="photo">
+            <img src="photos/06.jpeg" onclick="zoom(this)">
+            <span class="tag">Forever ❤️</span>
+        </div>
+
+    </div>
+
+    <button class="btn next" onclick="next()">
+        Last surprise... 💌
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 14
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div class="tiny">
+        25 August 2026 • For Priyanshi
+    </div>
+
+    <div class="letter">
+
+        <h2>
+            Dear Priyanshi,
+        </h2>
+
+        <p>
+            Tum meri life ka woh part ho
+            jiske bina sab kuch thoda incomplete sa lagta hai.
+        </p>
+
+        <p>
+            Humne saath mein hasi hai,
+            argue kiya hai,
+            manaaya hai,
+            aur bahut saari beautiful memories banayi hain.
+        </p>
+
+        <p>
+            Main promise karta hoon —
+            life kitni bhi busy ho,
+            tumhare saath woh silly moments,
+            random laughs aur cute fights
+            kabhi khatam nahi hone dunga. ❤️
+        </p>
+
+        <p style="text-align:right">
+
+            Forever yours,
+
+            <br>
+
+            <b>
+                Mayank ❤️
+            </b>
+
+        </p>
+
+    </div>
+
+    <h2 style="margin-top:35px">
+        Happy Birthday, Meri Jaan 🎂
+    </h2>
+
+    <p class="big">
+        I Love You.
+        Abhi bhi.
+        Kal bhi.
+        Hamesha. ❤️
+    </p>
+
+    <button class="btn next" onclick="next()">
+        One Last Thing... ✨
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     SCENE 15
+     ===================================================== -->
+
+<section class="scene">
+
+<div class="card">
+
+    <div style="font-size:70px">
+        🎂❤️✨
+    </div>
+
+    <h1 style="font-size:clamp(65px,13vw,125px)">
+        Happy Birthday
+    </h1>
+
+    <h2 class="pink">
+        Priyanshi
+    </h2>
+
+    <p>
+        Thank you for being my favourite person,
+        my partner, my home. ❤️
+    </p>
+
+    <p
+        class="serif"
+        style="font-size:32px">
+
+        “I would choose you again.
+        <br>
+        Every single time.”
+
+    </p>
+
+    <p style="margin-top:30px">
+
+        <b>
+            — Mayank ❤️
+        </b>
+
+    </p>
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     IMAGE MODAL
+     ===================================================== -->
+
+<div
+    class="modal"
+    id="modal"
+    onclick="this.classList.remove('show')">
+
+    <span class="close">
+        ×
+    </span>
+
+    <img id="zoomed">
+
+</div>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     ===================================================== -->
+
+<script>
+
+let current = 0;
+
+const scenes =
+    [...document.querySelectorAll('.scene')];
+
+const counter =
+    document.getElementById('counter');
+
+const dots =
+    document.getElementById('dots');
+
+const music =
+    document.getElementById('music');
+
+const music2 =
+    document.getElementById('music2');
+
+let songChanged = false;
+
+
+/* =====================================================
+   MUSIC
+   ===================================================== */
+
+window.addEventListener(
+    "load",
+    () => {
+        music.play().catch(()=>{});
+    }
+);
+
+
+/* =====================================================
+   DOTS
+   ===================================================== */
+
+scenes.forEach((_,i)=>{
+
+    let b =
+        document.createElement('button');
+
+    b.className =
+        'dot' +
+        (i === 0 ? ' on' : '');
+
+    b.onclick =
+        () => show(i);
+
+    dots.appendChild(b);
+
+});
+
+
+/* =====================================================
+   SHOW SCENE
+   ===================================================== */
+
+function show(i){
+
+    if(
+        i < 0 ||
+        i >= scenes.length
+    ){
+        return;
+    }
+
+    scenes[current]
+        .classList
+        .remove('active');
+
+    current = i;
+
+    scenes[current]
+        .classList
+        .add('active');
+
+    counter.textContent =
+        (current + 1) +
+        ' / ' +
+        scenes.length;
+
+    [...dots.children]
+        .forEach((d,j)=>{
+
+            d.classList.toggle(
+                'on',
+                j === current
+            );
+
+        });
+
+    burst();
+
+}
+
+
+/* =====================================================
+   NEXT
+   ===================================================== */
+
+function next(){
+
+    show(current + 1);
+
+    if(!songChanged){
+
+        music
+            .play()
+            .catch(()=>{});
+
+    }
+
+}
+
+
+/* =====================================================
+   KEYBOARD
+   ===================================================== */
+
+document.addEventListener(
+    'keydown',
+    e => {
+
+        if(
+            e.key === 'ArrowRight' ||
+            e.key === 'Enter'
+        ){
+
+            next();
+
+        }
+
+        if(
+            e.key === 'ArrowLeft'
+        ){
+
+            show(current - 1);
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   SWIPE
+   ===================================================== */
+
+let sx = 0;
+
+document.addEventListener(
+    'touchstart',
+    e => {
+
+        sx =
+            e.touches[0].clientX;
+
+    }
+);
+
+document.addEventListener(
+    'touchend',
+    e => {
+
+        let dx =
+            e.changedTouches[0].clientX -
+            sx;
+
+        if(
+            Math.abs(dx) > 70
+        ){
+
+            dx < 0
+                ? next()
+                : show(current - 1);
+
+        }
+
+    }
+);
+
+
+/* =====================================================
+   MUSIC TOGGLE
+   ===================================================== */
+
+function toggleMusic(){
+
+    let active =
+        songChanged
+            ? music2
+            : music;
+
+    active.paused
+        ? active.play().catch(()=>{})
+        : active.pause();
+
+}
+
+
+/* =====================================================
+   START SONG
+   ===================================================== */
+
+function startFirstSong(){
+
+    songChanged = false;
+
+    music2.pause();
+
+    music2.currentTime = 0;
+
+    music.currentTime = 0;
+
+    music.play().catch(()=>{});
+
+}
+
+
+/* =====================================================
+   CHANGE SONG
+   ===================================================== */
+
+function changeSong(){
+
+    songChanged = true;
+
+    music.pause();
+
+    music.currentTime = 0;
+
+    music2.currentTime = 0;
+
+    music2.play().catch(()=>{});
+
+    document
+        .querySelector('.qbox .btn')
+        .textContent =
+        'Ab ye wala better hai 😌🎵';
+
+}
+
+
+/* =====================================================
+   YES BUTTON
+   ===================================================== */
+
+function yes(){
+
+    document
+        .getElementById('yesMsg')
+        .style.display = 'block';
+
+    document
+        .getElementById('afterYes')
+        .style.display = 'inline-block';
+
+    burst(100);
+
+}
+
+
+/* =====================================================
+   NO BUTTON
+   ===================================================== */
+
+function runNo(){
+
+    let b =
+        document.getElementById('no');
+
+    b.style.position = 'fixed';
+
+    b.style.zIndex = 60;
+
+    const maxX = Math.max(20, innerWidth - b.offsetWidth - 20);
+    const maxY = Math.max(20, innerHeight - b.offsetHeight - 20);
+
+    b.style.left =
+        (20 + Math.random() * Math.max(0, maxX - 20)) + 'px';
+
+    b.style.top =
+        (20 + Math.random() * Math.max(0, maxY - 20)) + 'px';
+
+    burst(20);
+
+}
+
+
+/* =====================================================
+   IMAGE ZOOM
+   ===================================================== */
+
+function zoom(im){
+
+    document
+        .getElementById('zoomed')
+        .src = im.src;
+
+    document
+        .getElementById('modal')
+        .classList
+        .add('show');
+
+}
+
+
+/* =====================================================
+   CANVAS EFFECT
+   ===================================================== */
+
+const c =
+    document.getElementById('fx');
+
+const x =
+    c.getContext('2d');
+
+let W,H,P=[];
+
+
+function size(){
+
+    W =
+        c.width =
+        innerWidth;
+
+    H =
+        c.height =
+        innerHeight;
+
+}
+
+size();
+
+addEventListener(
+    'resize',
+    size
+);
+
+
+/* =====================================================
+   PARTICLE BURST
+   ===================================================== */
+
+function burst(n=60){
+
+    for(
+        let i=0;
+        i<n;
+        i++
+    ){
+
+        P.push({
+
+            x:W/2,
+
+            y:H*.4,
+
+            vx:
+                (Math.random()-.5)*10,
+
+            vy:
+                (Math.random()-.8)*10,
+
+            s:
+                Math.random()*5+2,
+
+            l:
+                100 +
+                Math.random()*100
+
+        });
+
+    }
+
+}
+
+
+/* =====================================================
+   PARTICLE LOOP
+   ===================================================== */
+
+function loop(){
+
+    x.clearRect(
+        0,
+        0,
+        W,
+        H
+    );
+
+    P.forEach((p,i)=>{
+
+        p.x += p.vx;
+
+        p.vy += .12;
+
+        p.y += p.vy;
+
+        p.l--;
+
+        x.globalAlpha =
+            Math.max(
+                0,
+                p.l/160
+            );
+
+        x.fillStyle =
+            [
+                '#ff69ae',
+                '#ffd166',
+                '#fff',
+                '#ff879b'
+            ][i%4];
+
+        x.beginPath();
+
+        x.arc(
+            p.x,
+            p.y,
+            p.s,
+            0,
+            7
+        );
+
+        x.fill();
+
+    });
+
+    P =
+        P.filter(
+            p => p.l > 0
+        );
+
+    x.globalAlpha = 1;
+
+    requestAnimationFrame(loop);
+
+}
+
+loop();
+
+</script>
+
+</body>
+</html>
